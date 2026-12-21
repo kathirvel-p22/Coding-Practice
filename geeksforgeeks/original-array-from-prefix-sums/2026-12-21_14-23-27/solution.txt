@@ -1,0 +1,10 @@
+class Solution:
+    def decodeArray(self, presum: list[int]) -> list[int]:
+            e1 = presum[0]
+            e2 = presum[0]
+            for i in range(1, len(presum)):
+                e1 = presum[i]
+                presum[i] = presum[i] -e2
+                e2 = e1
+            return presum
+
