@@ -1,0 +1,10 @@
+class Solution:
+    def bulbSwitch(self, n: int) -> int:
+        lo, hi = 0, 46341
+        while lo < hi:
+            mid = (lo + hi + 1) // 2
+            if mid * mid <= n:
+                lo = mid
+            else:
+                hi = mid - 1
+        return lo
